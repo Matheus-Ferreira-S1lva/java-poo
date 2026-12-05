@@ -1,4 +1,4 @@
-package Interfaces;
+package interfaces.escritorio;
 
 public class RelatorioPDF implements Exportavel {
     @Override

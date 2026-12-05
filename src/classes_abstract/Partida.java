@@ -9,7 +9,7 @@ public class Partida {
 
         List<Jogador> time = new ArrayList<>();
         time.add(new Goleiro("Carlos"));
-        time.add(new Zagueiro("Fernanda"));
+        time.add(new Zagueiro("Fernando"));
         time.add(new Atacante("João"));
 
         for (Jogador jogador : time) {
