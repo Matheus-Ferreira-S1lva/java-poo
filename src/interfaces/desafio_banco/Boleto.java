@@ -23,7 +23,7 @@ public class Boleto implements Pagamento {
     @Override
     public void processarPgto(double valor) {
         if (codigoBarras == null || dataVencimento == null || !Double.isFinite(valor)
-                || valor <= 0 ||dataVencimento.isBefore(LocalDate.now())) {
+                || valor <= 0 || dataVencimento.isBefore(LocalDate.now())) {
             throw new IllegalArgumentException("Processamento falhou");
         }
         System.out.printf("Pagamento de R$ %.2f processado com sucesso!%n", valor);    }
