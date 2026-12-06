@@ -58,10 +58,16 @@ public class CartaoCredito implements Pagamento {
 
     // Implementa o método exigido pela interface Pagamento
     @Override
-    public void processarPagamento(double valor) {
+    public void processarPgto(double valor) {
         // Garante que o valor da compra não seja zero nem negativo
         if (valor <= 0) {
             throw new IllegalArgumentException("Valor inválido: o pagamento deve ser maior que zero.");
+        }
+
+        if (numeroCartao == null || nomeTitular == null ||
+                validade == null || cvv == null) {
+
+            throw new IllegalStateException("Dados do cartão incompletos.");
         }
 
         // Exibe a mensagem formatando o valor com 2 casas decimais e quebrando a linha
